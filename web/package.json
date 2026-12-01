@@ -1,0 +1,20 @@
+{
+  "name": "call-center-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vonage/client-sdk": "^2.3.1",
+    "@vonage/vivid": "5.30.0",
+    "lit-html": "^3.2.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "vite": "^7.1.0"
+  }
+}

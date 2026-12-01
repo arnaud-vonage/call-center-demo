@@ -1,0 +1,6 @@
+fastapi[standard]
+httpx
+pyjwt[crypto]
+pydantic-settings
+google-cloud-storage
+pytest

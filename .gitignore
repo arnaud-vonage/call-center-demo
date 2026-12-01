@@ -1,0 +1,9 @@
+.env
+*.key
+data.json
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
